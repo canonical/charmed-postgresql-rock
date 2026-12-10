@@ -22,13 +22,11 @@ parts:
         overlay-packages:
             - ca-certificates
             - tzdata
-            - python3
             - logrotate
             - libfreetype6
             - libjson-c5
             - libtirpc-dev
             - libedit2
-            - libevent-2.1-7t64
     non-root-user:
         plugin: nil
         after:
