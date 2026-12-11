@@ -27,7 +27,6 @@ parts:
             - libjson-c5
             - libtirpc-dev
             - libedit2
-            # Provided by core26 in the snap, not by the ubuntu@26.04 rock base.
             - libexpat1
             - libffi8
             - libreadline8t64
@@ -37,6 +36,7 @@ parts:
             - libhogweed6t64
             - libidn2-0
             - libunistring5
+            - libassuan9
     non-root-user:
         plugin: nil
         after:
